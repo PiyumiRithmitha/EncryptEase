@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Copyright (c) 2015, 2019, Gluon and/or its affiliates.
+  All rights reserved. Use is subject to license terms.
+
+  This file is available and licensed under the following license:
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions
+  are met:
+
+  - Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  - Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the distribution.
+  - Neither the name of Oracle Corporation nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+-->
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="378.0" prefWidth="533.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.app.crypto.SelectionController">
+  <children>
+    <AnchorPane maxHeight="-1.0" maxWidth="-1.0" minWidth="-Infinity" prefHeight="363.0" prefWidth="533.0" style="-fx-background-color: #FFFFFF;" VBox.vgrow="ALWAYS">
+         <children>
+            <MFXButton layoutX="321.0" layoutY="150.0" onAction="#getEncryptionWindow" prefHeight="50.0" prefWidth="174.0" style="-fx-background-color: #0a7075;" text="Encrypt" textFill="WHITE">
+               <font>
+                  <Font name="Poppins ExtraBold" size="20.0" />
+               </font>
+            </MFXButton>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#032f30" height="78.0" layoutY="-1.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="533.0" />
+            <Label alignment="CENTER" layoutX="173.0" layoutY="6.0" prefHeight="41.0" prefWidth="188.0" text="EncryptEase" textFill="WHITE">
+               <font>
+                  <Font name="Poppins Bold" size="29.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="168.0" layoutY="47.0" prefHeight="23.0" prefWidth="198.0" text="Securing Your World, Bit by Bit" textFill="WHITE">
+               <font>
+                  <Font name="Poppins Regular" size="13.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="230.0" fitWidth="230.0" layoutX="39.0" layoutY="104.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@bg.jpg" />
+               </image>
+            </ImageView>
+            <MFXButton layoutX="321.0" layoutY="228.0" onAction="#getDecryptionWindow" prefHeight="50.0" prefWidth="174.0" style="-fx-background-color: #0a7075;" text="Decrypt" textFill="WHITE">
+               <font>
+                  <Font name="Poppins ExtraBold" size="20.0" />
+               </font>
+            </MFXButton>
+            <Label layoutX="106.0" layoutY="354.0" text="© Uva Wellassa University [2024]. All Rights Reserved">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+         </children>
+    </AnchorPane>
+  </children>
+</VBox>

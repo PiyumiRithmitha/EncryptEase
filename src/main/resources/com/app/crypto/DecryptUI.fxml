@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Copyright (c) 2015, 2019, Gluon and/or its affiliates.
+  All rights reserved. Use is subject to license terms.
+
+  This file is available and licensed under the following license:
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions
+  are met:
+
+  - Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  - Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the distribution.
+  - Neither the name of Oracle Corporation nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+-->
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<VBox minWidth="-Infinity" prefHeight="400.0" prefWidth="618.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.app.crypto.DecryptionController">
+  <children>
+    <AnchorPane maxHeight="-1.0" maxWidth="-1.0" minWidth="-Infinity" prefHeight="400.0" prefWidth="606.0" style="-fx-background-color: #FFFF;" VBox.vgrow="ALWAYS">
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#032f30" height="78.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="618.0" />
+            <Label layoutX="233.0" layoutY="8.0" prefHeight="41.0" prefWidth="188.0" text="EncryptEase" textFill="WHITE">
+               <font>
+                  <Font name="Poppins Bold" size="29.0" />
+               </font>
+            </Label>
+            <Label layoutX="229.0" layoutY="48.0" prefHeight="23.0" prefWidth="198.0" text="Securing Your World, Bit by Bit" textFill="WHITE">
+               <font>
+                  <Font name="Poppins Regular" size="13.0" />
+               </font>
+            </Label>
+            <TextField fx:id="getDecryptText" layoutX="29.0" layoutY="127.0" prefHeight="33.0" prefWidth="572.0">
+               <font>
+                  <Font name="Poppins Medium" size="14.0" />
+               </font>
+            </TextField>
+            <TextField fx:id="getDecryptKey" layoutX="29.0" layoutY="196.0" prefHeight="33.0" prefWidth="572.0">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </TextField>
+            <Label contentDisplay="RIGHT" layoutX="29.0" layoutY="171.0" text="Enter the key" textFill="#0a7075">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label contentDisplay="RIGHT" layoutX="29.0" layoutY="102.0" text="Enter text to Decrypt" textFill="#0a7075">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Label>
+            <MFXButton layoutX="478.0" layoutY="246.0" onAction="#decryption" prefHeight="33.0" prefWidth="123.0" rippleColor="#0a7075" style="-fx-background-color: #032f30;" text="Decrypt" textFill="WHITE">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </MFXButton>
+            <TextArea fx:id="decryptResult" editable="false" layoutX="28.0" layoutY="300.0" prefHeight="78.0" prefWidth="572.0">
+               <font>
+                  <Font name="Poppins Medium" size="14.0" />
+               </font>
+            </TextArea>
+            <Label contentDisplay="RIGHT" layoutX="29.0" layoutY="279.0" text="Result" textFill="#0a7075">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="emptyFiledError" layoutX="29.0" layoutY="238.0" prefHeight="17.0" prefWidth="150.0" text="Empty fileds not allowed" textFill="#f80909" visible="false">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="keyDigitsError" layoutX="29.0" layoutY="238.0" prefHeight="17.0" prefWidth="198.0" text="The Key should be a set of digits" textFill="#f80909" visible="false">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="noContent" layoutX="78.0" layoutY="280.0" prefHeight="17.0" prefWidth="123.0" text="No Content to copy" textFill="#f20303" visible="false">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="keyDigitsError2" layoutX="29.0" layoutY="238.0" prefHeight="17.0" prefWidth="242.0" text="Key digits must be unique can't repeat" textFill="#f80909" visible="false">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="18.0" fitWidth="19.0" layoutX="571.0" layoutY="310.0" onMouseClicked="#copyContent" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@copy.png" />
+               </image>
+            </ImageView>
+            <MFXButton layoutX="29.0" layoutY="27.0" onAction="#goToHome" prefHeight="18.0" prefWidth="58.0" style="-fx-background-color: #FFFFFF;" text="Home" textFill="#0a7075">
+               <font>
+                  <Font name="Calibri Bold" size="13.0" />
+               </font>
+            </MFXButton>
+         </children>
+    </AnchorPane>
+  </children>
+</VBox>
